@@ -1,0 +1,33 @@
+
+## Install FFmpeg on Linux
+
+  - APT
+```bash
+sudo apt-get update
+sudo apt install ffmpeg
+```
+  - Snap
+```bash
+sudo snap install ffmpeg
+```
+
+## Install FFmpeg on Windows
+Steps are [based on video.stackexchange.com/a/20496](https://video.stackexchange.com/a/20496), note that the download site in the answer is outdated as of October 2021.
+  - Download the `ffmpeg-git-full` variant from <https://www.gyan.dev/ffmpeg/builds/>. The direct link of the 7z archive is <https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-full.7z>.
+  - Uncompress the archive.
+  - Copy the bin directory from the decompressed folder, and paste inside `C:\Program Files\ffmpeg\`.
+  - Right-click on "This PC" and navigate to `Properties > Advanced System Settings > Advanced tab > Environment Variables`.
+  - In the Environment Variables window, click the "Path" row under the "Variable" column, then click Edit.
+  - Click New and add `C:\Program Files\ffmpeg\bin\`to the list.
+  - Click Ok on all the windows we opened. (Answer positive)
+
+If you still have doubts read the answer <https://video.stackexchange.com/a/20496>, it has images.
+
+Prefer video? <https://www.youtube.com/watch?v=qjtmgCb8NcE>.
+
+## Install FFmpeg on macOS
+```bash
+brew install FFmpeg
+```
+</p>
+</details>
