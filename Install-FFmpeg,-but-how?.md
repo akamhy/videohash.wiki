@@ -26,6 +26,8 @@ If you still have doubts read the answer <https://video.stackexchange.com/a/2049
 Prefer video? <https://www.youtube.com/watch?v=qjtmgCb8NcE>.
 
 ## Install FFmpeg on macOS
+
+  - Homebrew
 ```bash
 brew install FFmpeg
 ```
