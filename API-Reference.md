@@ -1,4 +1,8 @@
 ### VideoHash class
+
+Only one of the path and URL must be passed, passing both will raise `ValueError`. And if none of them is passed will raise `videohash.exceptions.DidNotSupplyPathOrUrl`.
+
+
 videohash.**VideoHash**(path=None, url=None, storage_path=None, download_worst=True)
 
  * creates a VideoHash object that can be used to calculate the video hash value for a video
