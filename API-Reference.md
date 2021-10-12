@@ -10,9 +10,9 @@ videohash.**VideoHash**(path=None, url=None, storage_path=None, download_worst=T
 > * storage_path - If you want to provide a storage path for the files created/downloaded by the instance, pass the absolute path to that directory.
 > * download_worst - If set to False, download the default quality of youtube-dl/yt-dlp downloader else download the worst quality video possible to save bandwidth. These two downloaders usually default to the best quality available.
 
-### Delete the storage directory
+### Deleting the storage path
 
-The `delete_storage_path()` method deletes the storage directory, please remember that deleting the storage directory will also delete the collage, extracted frames, and the downloaded video.
+The `delete_storage_path()` method deletes the storage path, please remember that deleting the storage directory will also delete the collage, extracted frames, and the downloaded video.
 
 ```python
 >>> from videohash import VideoHash
