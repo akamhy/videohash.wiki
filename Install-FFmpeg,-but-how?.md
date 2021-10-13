@@ -3,7 +3,6 @@
 
   - APT
 ```bash
-sudo apt-get update
 sudo apt install ffmpeg
 ```
   - Snap
