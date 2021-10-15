@@ -5,6 +5,12 @@
 ```bash
 sudo apt install ffmpeg
 ```
+
+  - pacman
+```bash
+pacman -S ffmpeg
+```
+
   - Snap
 > :warning: **Do not use Snap if you don't want to pass a storage_path while creating the VideoHash object.**: videohash stores instance generated files in the /tmp directory and snaps by design can't access the /tmp directory but only your /home and /snap.
 ```bash
