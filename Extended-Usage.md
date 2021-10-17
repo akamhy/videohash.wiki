@@ -76,6 +76,7 @@ The VideoHash objects have some useful attributes and they are described here.
 #### `storage_path`
 
 #### `video_path`
+* See [ Accessing the video_dir, video_download_dir and video_path ](#accessing-the-video_dir-video_download_dir-and-video_path)
 
 #### `task_uid`
 
