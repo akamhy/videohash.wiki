@@ -47,15 +47,3 @@ Whenever a VideoHash instance is created, it creates certain directories and fil
 '/tmp/tmprf3g8gqi/temp_storage_dir/jbdz59cjosxf/downloadedvideo/'
 >>> 
 ```
-
-
-### Deleting the storage path
-
-The `delete_storage_path()` method deletes the storage path, please remember that deleting the storage directory will also delete the collage, extracted frames, and the downloaded video.
-
-```python
->>> from videohash import VideoHash
->>> hash1 = VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=False)
->>> hash1.delete_storage_path()
-
-```
