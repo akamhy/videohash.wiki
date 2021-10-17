@@ -90,10 +90,10 @@ True
 * If you passed a path of the input video, this attribute stores that path. If you passed a URL this attribute is `None`.
 
 ```python
->>> videohash1.path
+>>> videohash2.path
 >>> "/home/akamhy/Downloads/rocket.mkv"
 <class 'NoneType'>
->>> type(videohash2.path)
+>>> type(videohash1.path)
 <class 'NoneType'>
 ```
 
@@ -101,9 +101,9 @@ True
 * If you passed a URL of the input video, this attribute stores that URL. If you passed a path this attribute is `None`.
 
 ```python
->>> type(videohash1.url)
+>>> type(videohash12.url)
 <class 'NoneType'>
->>> videohash2.url
+>>> videohash1.url
 'https://www.youtube.com/watch?v=PapBjpzRhnA'
 ```
 
