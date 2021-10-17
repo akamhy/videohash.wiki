@@ -87,6 +87,25 @@ The VideoHash objects have some useful attributes and they are described here.
 * See [ Accessing the video_dir, video_download_dir and video_path ](#accessing-the-video_dir-video_download_dir-and-video_path)
 
 #### `task_uid`
+* I guess here code will work better than words.
+```python
+   @staticmethod
+    def _get_task_uid():
+        """
+        Returns a unique task id for the instance. Task id is used to
+        differentiate the instance files from the other unrelated files.
+        We want to make sure that only the instance is manipulating the instance files
+        and no other process nor user by accident deletes or edits instance files while
+        we are still processing.
+        """
+        sys_random = random.SystemRandom()
+        return "".join(
+            sys_random.choice(
+                "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+            )
+            for _ in range(20)
+        )
+```
 
 
 
