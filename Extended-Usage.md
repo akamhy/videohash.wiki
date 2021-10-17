@@ -1,7 +1,13 @@
-
 ### Attributes of VideoHash objects
 
 The VideoHash objects have some useful attributes and they are described here and see also [ Accessing files created by VideoHash instance](#accessing-files-created-by-videohash-instance).
+
+```python
+from videohash import VideoHash
+videohash1 = VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=False) # VIDEO : Artemis I Hot Fire Test
+videohash2 = VideoHash(path="/home/akamhy/Downloads/rocket.mkv") # VIDEO : Artemis I Hot Fire Test, same as video as of videohash1
+
+```
 
 #### `hash`
 * The videohash-value of the input video. A 64-bit python string and is prefixed with `0b`.
