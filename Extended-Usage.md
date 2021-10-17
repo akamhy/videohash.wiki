@@ -12,6 +12,23 @@ videohash2 = VideoHash(path="/home/akamhy/Downloads/rocket.mkv") # VIDEO : Artem
 #### `hash`
 * The videohash-value of the input video. A 64-bit python string and is prefixed with `0b`.
 
+```python
+>>> videohash1.hash
+'0b0011010000011111111011111111111110001111011110000000000000000000'
+>>> videohash2.hash
+'0b0011010000011111111011111111111110001111011110000000000000000000'
+>>> videohash1.hash == "0b0011010000011111111011111111111110001111011110000000000000000000"
+True
+>>> videohash1.hash == videohash2.hash
+True
+>>> videohash1 == videohash2
+True
+>>> videohash1 - videohash1
+0
+>>> videohash1 - "0b0011010000011111111011111111111110001111011110000000000000000000"
+0
+```
+
 #### `hash_hex`
 * Hexadeciaml representation of the `hash` prefixed with `0x`.
 
