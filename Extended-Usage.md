@@ -1,4 +1,5 @@
 ### Downloading the best quality video(if possible from sites like YouTube and Vimeo)
+
 The VideoHash class has a `download_worst` parameter and the default argument is `True`, this is to save bandwidth but sometimes the worst files might have very big black borders and the hash-value might not match. To overcome this issue you can set the argument Value of `download_worst` to False and make youtube-dl/yt-dlp download the best available video.
 
 ```python
@@ -15,6 +16,7 @@ The `delete_storage_path()` method deletes the storage path, please remember tha
 ```
 
 ### Accessing files created by VideoHash instance
+
 Whenever a VideoHash instance is created, it creates some directories and files. It should also download the video if an URL is used to calculate the videohash value.
 
 ```python
@@ -49,3 +51,34 @@ The frames of the input video are extracted and stored in the `frames_dir` by th
 >>> videohash1.video_download_dir
 '/tmp/tmprf3g8gqi/temp_storage_dir/jbdz59cjosxf/downloadedvideo/' 
 ```
+
+### Attributes of VideoHash objects
+
+The VideoHash objects have some useful attributes and they are described here.
+
+#### `hash`
+
+#### `hash_hex`
+
+#### `bits_in_hash`
+
+#### `bitlist`
+
+#### `collage_path`
+
+#### `image`
+
+#### `path`
+
+#### `url`
+
+#### `storage_path`
+
+#### `video_path`
+
+#### `task_uid`
+
+
+
+
+
