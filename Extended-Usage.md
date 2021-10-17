@@ -54,7 +54,7 @@ The frames of the input video are extracted and stored in the `frames_dir` by th
 
 ### Attributes of VideoHash objects
 
-The VideoHash objects have some useful attributes and they are described here.
+The VideoHash objects have some useful attributes and they are described here and see also [ Accessing files created by VideoHash instance](#accessing-files-created-by-videohash-instance).
 
 #### `hash`
 * The videohash-value of the input video. A 64-bit python string and is prefixed with `0b`.
