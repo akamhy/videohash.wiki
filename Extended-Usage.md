@@ -48,6 +48,13 @@ True
 #### `bits_in_hash`
 * A constant, 64. Indicates the number of bits in the hash.
 
+```python
+>>> videohash1.bits_in_hash
+64
+>>> videohash2.bits_in_hash
+64
+```
+
 #### `bitlist`
 * The bits of the hash in a python list, only the bits are present in the string but not the prefix '0b'. The number of elements in the list is always 64.
 
