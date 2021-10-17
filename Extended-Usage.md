@@ -32,6 +32,19 @@ True
 #### `hash_hex`
 * Hexadeciaml representation of the `hash` prefixed with `0x`.
 
+```python
+>>> videohash1.hash_hex
+'0x341fefff8f780000'
+>>> videohash2.hash_hex
+'0x341fefff8f780000'
+>>> videohash1 - "0x341fefff8f780000"
+0
+>>> videohash1 == "0x341fefff8f780000"
+True
+>>> videohash1 == videohash2.hash_hex
+True
+```
+
 #### `bits_in_hash`
 * A constant, 64. Indicates the number of bits in the hash.
 
