@@ -65,6 +65,7 @@ The VideoHash objects have some useful attributes and they are described here.
 #### `bitlist`
 
 #### `collage_path`
+* See [ Accessing the collage_path and collage_dir ](#accessing-the-collage_path-and-collage_dir)
 
 #### `image`
 
