@@ -57,23 +57,31 @@ The frames of the input video are extracted and stored in the `frames_dir` by th
 The VideoHash objects have some useful attributes and they are described here.
 
 #### `hash`
+* The videohash-value of the input video. A 64-bit python string and is prefixed with `0b`.
 
 #### `hash_hex`
+* Hexadeciaml representation of the `hash` prefixed with `0x`.
 
 #### `bits_in_hash`
+* A constant, 64. Indicates the number of bits in the hash.
 
 #### `bitlist`
+* The bits of the hash in a python list, only the bits are present in the string but not the prefix '0b'. The number of elements in the list is always 64.
 
 #### `collage_path`
 * See [ Accessing the collage_path and collage_dir ](#accessing-the-collage_path-and-collage_dir)
 
 #### `image`
+* Type `PIL.JpegImagePlugin.JpegImageFile`. The collage image PIL object.
 
 #### `path`
+* If you passed a path of the input video, this attribute stores that path. If you passed a URL this attribute is `None`.
 
 #### `url`
+* If you passed a URL of the input video, this attribute stores that URL. If you passed a path this attribute is `None`.
 
 #### `storage_path`
+* The storage directory for the instance-generated files. See also [ Accessing files created by VideoHash instance](#accessing-files-created-by-videohash-instance) and [ Deleting the storage path](#deleting-the-storage-path).
 
 #### `video_path`
 * See [ Accessing the video_dir, video_download_dir and video_path ](#accessing-the-video_dir-video_download_dir-and-video_path)
