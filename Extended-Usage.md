@@ -5,7 +5,7 @@ The VideoHash objects have some useful attributes and they are described here an
 ```python
 from videohash import VideoHash
 videohash1 = VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=False) # VIDEO : Artemis I Hot Fire Test
-videohash2 = VideoHash(path="/home/akamhy/Downloads/rocket.mkv") # VIDEO : Artemis I Hot Fire Test, same as video as of videohash1
+videohash2 = VideoHash(path="/home/akamhy/Downloads/rocket.mkv") # VIDEO : Artemis I Hot Fire Test, same video as of videohash1
 
 ```
 
