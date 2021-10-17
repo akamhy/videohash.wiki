@@ -101,7 +101,7 @@ True
 * If you passed a URL of the input video, this attribute stores that URL. If you passed a path this attribute is `None`.
 
 ```python
->>> type(videohash12.url)
+>>> type(videohash2.url)
 <class 'NoneType'>
 >>> videohash1.url
 'https://www.youtube.com/watch?v=PapBjpzRhnA'
