@@ -12,5 +12,5 @@ videohash.**VideoHash**(path=None, url=None, storage_path=None, download_worst=T
 > * path - Absolute path of the video file.
 > * url - URL of the video file. Every URL that is supported by the youtube-dl or yt-dlp package can be used.
 > * storage_path - If you want to provide a storage path for the files created/downloaded by the instance, pass the absolute path to that directory.
-> * download_worst - If set to False, download the default quality of youtube-dl/yt-dlp downloader else download the worst quality video possible to save bandwidth. These two downloaders usually default to the best quality available.
+> * download_worst - The default argument is `True` and the instance downloads the worst quality video possible to save bandwidth. If set to False, download the default quality of youtube-dl/yt-dlp downloader. These two downloaders default to the best quality video.
 
