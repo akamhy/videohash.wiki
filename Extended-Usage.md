@@ -10,8 +10,6 @@ VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=Fals
 The `delete_storage_path()` method deletes the storage path, please remember that deleting the storage directory will also delete the collage, extracted frames, and the downloaded video. If you passed an argument to the `storage_path` that directory will **not** be deleted but only the files and directories created inside that directory will be deleted, this is a feature(not a bug) to ensure that multiple instances of the same program are not deleting the storage path while other instances still require that storage directory.
 
 ```python
->>> from videohash import VideoHash
->>> hash1 = VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=False)
->>> hash1.delete_storage_path()
-
+>>> videohash1 = VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=False)
+>>> videohash1.delete_storage_path() # Delete the storage_path
 ```
