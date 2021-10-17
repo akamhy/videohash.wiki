@@ -89,8 +89,23 @@ True
 #### `path`
 * If you passed a path of the input video, this attribute stores that path. If you passed a URL this attribute is `None`.
 
+```python
+>>> videohash1.path
+>>> "/home/akamhy/Downloads/rocket.mkv"
+<class 'NoneType'>
+>>> type(videohash2.path)
+<class 'NoneType'>
+```
+
 #### `url`
 * If you passed a URL of the input video, this attribute stores that URL. If you passed a path this attribute is `None`.
+
+```python
+>>> type(videohash1.url)
+<class 'NoneType'>
+>>> videohash2.url
+'https://www.youtube.com/watch?v=PapBjpzRhnA'
+```
 
 #### `storage_path`
 * The storage directory for the instance-generated files. See also [ Accessing files created by VideoHash instance](#accessing-files-created-by-videohash-instance) and [ Deleting the storage path](#deleting-the-storage-path).
