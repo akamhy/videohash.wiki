@@ -30,7 +30,7 @@ True
 ```
 
 #### `hash_hex`
-* Hexadeciaml representation of the `hash` prefixed with `0x`.
+* Hexadecimal representation of the `hash` prefixed with `0x`.
 
 ```python
 >>> videohash1.hash_hex
