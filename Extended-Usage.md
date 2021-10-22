@@ -144,7 +144,7 @@ VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=Fals
 
 ### Deleting the storage path
 
-The `delete_storage_path()` method deletes the storage path, please remember that deleting the storage directory will also delete the collage, extracted frames, and the downloaded video. If you passed an argument to the `storage_path` that directory will **not** be deleted but only the files and directories created inside that directory will be deleted, this is a feature(not a bug) to ensure that multiple instances of the same program are not deleting the storage path while other instances still require that storage directory.
+The `delete_storage_path()` method deletes the storage path, please remember that deleting the storage directory will also delete the collage, extracted frames, and the downloaded video. If you passed an argument to the `storage_path` that directory will **not** be deleted but only the files and directories created inside that directory by the instance will be deleted, this is a feature(not a bug) to ensure that multiple instances of the same program are not deleting the storage path while other instances still require that storage directory.
 
 > :warning: **Many OS delete the temporary directory on boot or they never delete it.**: If you will be calculating videohash-value for many videos and don't want to run out of storage don't forget to delete the storage path.
 
