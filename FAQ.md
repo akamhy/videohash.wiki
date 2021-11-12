@@ -14,4 +14,4 @@
   > VideoHash works with GIFs but it was never designed to work with GIFs. I don't recommend using videohash with GIFs as I've personally witnessed an unacceptably higher collision rate of the hash values for GIFs.
 
 * What about languages other than python?
-  > Make a CLI interface for the python API of videohash and pass the file name as an argument and make the interface script print the hash value to the terminal and call the interface script from the language of your choice. It's trivial if you already have Python installed on your system.
+  > Make a CLI interface for the python API of videohash and pass the file name as an argument and make the interface script print the hash value to the terminal and call the interface script from the language of your choice. It's trivial if you already have Python installed on your system. Example API interface for videohash : <https://gist.github.com/akamhy/7d7f50b1d2b9c66679e7fe16adb52c15>.
