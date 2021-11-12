@@ -15,3 +15,31 @@ videohash.**VideoHash**(path=None, url=None, storage_path=None, download_worst=T
 > * download_worst - The default argument is `True` and the instance downloads the worst quality video possible to save bandwidth. If set to False, download the default quality of youtube-dl/yt-dlp downloader. These two downloaders default to the best quality video.
 
 
+### Exceptions
+
+DownloadSoftwareError
+  - Error related to yt-dlp package
+
+DownloadFailed
+  - yt-dlp failed to download the video
+
+DownloadOutPutDirDoesNotExits
+  - The output dir provided by the user lacks a download output directory.
+
+FFmpegNotFound
+  - FFmpeg either is not installed or not in path.
+
+FFmpegFailedToExtractFrames
+  - FFmpeg failed to extract any frames from the video.
+
+FramesExtractorOutPutDirDoesNotExits
+  - The frame output directory does not exist.
+
+StoragePathDoesNotExist
+  - The storage path supplied by the user does not exist.
+
+DidNotSupplyPathOrUrl
+  - The user did not supply either a path for the video or a valid URL.
+
+CollageOfZeroFramesError
+  - Raised if zero frames are passed for collage making
