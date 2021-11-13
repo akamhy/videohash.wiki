@@ -1,4 +1,4 @@
-**This is the extended usage page, API reference can be found [here](../API-Reference).**
+**This is the extended usage page, API reference can be found [here](../wiki/API-Reference).**
 
 ### Attributes of VideoHash objects
 
