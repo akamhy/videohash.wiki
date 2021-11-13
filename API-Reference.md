@@ -3,7 +3,7 @@
 Only one parameter out of `path` and `url` must have an argument, passing both will raise `ValueError`. And if none of them has an argument the instance will raise `videohash.exceptions.DidNotSupplyPathOrUrl`.
 
 
-videohash.**VideoHash**(path=None, url=None, storage_path=None, download_worst=True)
+#### videohash.**VideoHash**(path=None, url=None, storage_path=None, download_worst=True)
 
  * creates a VideoHash object that can be used to calculate the video hash value for a video
 
@@ -17,29 +17,32 @@ videohash.**VideoHash**(path=None, url=None, storage_path=None, download_worst=T
 
 ### Exceptions
 
-DownloadSoftwareError
-  - Error related to yt-dlp package
+##### `VideoHashError`
+  - Base Exception for the videohash package. All the other exceptions inherit from `VideoHashError`.
 
-DownloadFailed
-  - yt-dlp failed to download the video
+##### `StoragePathDoesNotExist`
+  - The storage path passed by the user does not exist. Make sure that the absolute directory path passed ends with either '/' or '\' depending on your system to avoid this exception.
 
-DownloadOutPutDirDoesNotExits
-  - The output dir provided by the user lacks a download output directory.
+##### `FramesExtractorOutPutDirDoesNotExist`
+  - The frames output directory passed to the frame extractor does not exist.
 
-FFmpegNotFound
-  - FFmpeg either is not installed or not in path.
+##### `DownloadOutPutDirDoesNotExist`
+  - The output directory passed to downloader for storing the downloaded video does not exist.
 
-FFmpegFailedToExtractFrames
-  - FFmpeg failed to extract any frames from the video.
+##### `DidNotSupplyPathOrUrl`
+  - Must supply either a path for the video or a valid URL.
 
-FramesExtractorOutPutDirDoesNotExits
-  - The frame output directory does not exist.
+##### `CollageOfZeroFramesError`
+  - Raised if zero frames are passed for collage making.
 
-StoragePathDoesNotExist
-  - The storage path supplied by the user does not exist.
+##### `DownloadFailed`
+  - Download software failed to download the video from the URL.
 
-DidNotSupplyPathOrUrl
-  - The user did not supply either a path for the video or a valid URL.
+##### `FFmpegError`
+  - Base error for the FFmpeg software.
 
-CollageOfZeroFramesError
-  - Raised if zero frames are passed for collage making
+##### `FFmpegNotFound`
+  - FFmpeg is either not installed or not in the executable path of the system.
+
+##### `FFmpegFailedToExtractFrames`
+  - FFmpeg failed to extract any frame at all. Maybe the input video is damaged or corrupt.
