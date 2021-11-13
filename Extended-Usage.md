@@ -1,3 +1,5 @@
+**This is the extended usage page, API reference can be found [here](../API-Reference).**
+
 ### Attributes of VideoHash objects
 
 The VideoHash objects have some useful attributes and they are described here and see also [ Accessing files created by VideoHash instance](#accessing-files-created-by-videohash-instance).
