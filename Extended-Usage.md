@@ -75,6 +75,16 @@ True
 True
 ```
 
+#### `video_duration`
+*  Retrieve the exact video duration as echoed by the FFmpeg and return the duration in seconds. The maximum duration supported is 999 hours, above which the regex is doomed to fail(no match).
+
+```python
+>>> videohash1.video_duration
+52.08
+>>> videohash2.video_duration
+52.08
+```
+
 #### `collage_path`
 * See [ Accessing the collage_path and collage_dir ](#accessing-the-collage_path-and-collage_dir)
 
