@@ -4,7 +4,7 @@
   > It is better than the original youtube-dl package because of the pace of its development. yt-dlp is probably the best site-agnostic video downloader on the internet.
 
 * Why the name videohash and not something else?
-  > Inspired by the [imagehash python package](https://github.com/JohannesBuchner/imagehash) and the hacker factor blog.
+  > See [imagehash python package](https://github.com/JohannesBuchner/imagehash)
 
 * Is it used in the industry?
   > Yes, I've been contacted by users who use videohash for detecting duplicate videos, video authentication, and content moderation. videohash is free for commercial and personal usage, don't ask for permission but please follow the terms of the MIT license.
