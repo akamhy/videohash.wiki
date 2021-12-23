@@ -35,7 +35,7 @@ Prefer video? <https://www.youtube.com/watch?v=qjtmgCb8NcE>.
 
   - Homebrew
 ```bash
-brew install FFmpeg
+brew install ffmpeg
 ```
 </p>
 </details>
