@@ -3,7 +3,7 @@
 * Why yt-dlp is the default downloader?
   > It is better than the original youtube-dl package because of the pace of its development. yt-dlp is probably the best site-agnostic video downloader on the internet.
 
-* Why the name videohash and not something else?
+* Why the name videohash?
   > See [imagehash python package](https://github.com/JohannesBuchner/imagehash)
 
 * Is it used in the industry?
