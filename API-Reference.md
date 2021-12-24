@@ -3,7 +3,7 @@
 Only one parameter out of `path` and `url` must have an argument, passing both will raise `ValueError`. And if none of them has an argument the instance will raise `videohash.exceptions.DidNotSupplyPathOrUrl`.
 
 
-#### videohash.**VideoHash**(path=None, url=None, storage_path=None, download_worst=True, frame_interval=1)
+#### videohash.**VideoHash**(path=None, url=None, storage_path=None, download_worst=False, frame_interval=1)
 
  * creates a VideoHash object that can be used to calculate the video hash value for a video
 
@@ -12,7 +12,7 @@ Only one parameter out of `path` and `url` must have an argument, passing both w
 > * path - Absolute path of the video file.
 > * url - URL of the video file. Every URL that is supported by the yt-dlp package can be used.
 > * storage_path - If you want to provide a storage path for the files created/downloaded by the instance, pass the absolute path to that directory.
-> * download_worst - The default argument is `True` and the instance downloads the worst quality video possible to save bandwidth. If set to False, download the default quality of youtube-dl/yt-dlp downloader. These two downloaders default to the best quality video.
+> * download_worst - If set to True, download the worst quality video. The default value is False, set True to conserve bandwidth.
 > * frame_interval - Number of frames extracted per unit time, the default value is 1 per unit time. For 1 frame per 5 seconds pass `1/5` or `0.2`. For 5 fps pass 5. Smaller `frame_interval` implies fewer frames and vice-versa.
 
 
