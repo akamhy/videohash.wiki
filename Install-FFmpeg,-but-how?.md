@@ -1,14 +1,24 @@
 
 ## Install FFmpeg on Linux
 
-  - APT
+  - APT (Debian, and Debian-based like Ubuntu)
 ```bash
 sudo apt install ffmpeg
 ```
 
-  - pacman
+  - dnf (Fedora)
+```bash
+sudo dnf install ffmpeg
+```
+
+  - pacman (Arch Linux)
 ```bash
 pacman -S ffmpeg
+```
+
+  - Termux (Android)
+```bash
+pkg install -y ffmpeg
 ```
 
   - Snap
