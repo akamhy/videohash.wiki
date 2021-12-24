@@ -151,7 +151,7 @@ True
 The VideoHash class has a `download_worst` parameter and the default argument is `False`. It can be set to `True` to save bandwidth but sometimes the worst files might have very big black borders and the hash-value might not match.
 
 ```python
-VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA") # To download the best quality video
+VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA") # DEFAULT: To download the best quality video
 VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=True) # To download the worst quality video
 ```
 
