@@ -6,7 +6,7 @@ The VideoHash objects have some useful attributes and they are described here an
 
 ```python
 from videohash import VideoHash
-videohash1 = VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=False) # VIDEO : Artemis I Hot Fire Test
+videohash1 = VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA") # VIDEO : Artemis I Hot Fire Test
 videohash2 = VideoHash(path="/home/akamhy/Downloads/rocket.mkv") # VIDEO : Artemis I Hot Fire Test, same video as of videohash1
 
 ```
@@ -161,7 +161,7 @@ The `delete_storage_path()` method deletes the storage path, please remember tha
 > :warning: **Many OS delete the temporary directory on boot or they never delete it.**: If you will be calculating videohash-value for many videos and don't want to run out of storage don't forget to delete the storage path.
 
 ```python
->>> videohash1 = VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA", download_worst=False)
+>>> videohash1 = VideoHash(url="https://www.youtube.com/watch?v=PapBjpzRhnA")
 >>> videohash1.delete_storage_path() # Delete the storage_path
 ```
 
