@@ -14,3 +14,6 @@
 
 * What about languages other than python?
   > Make a CLI interface for the python API of videohash and pass the file name as an argument and make the interface script print the hash value to the terminal and call the interface script from the language of your choice. It's trivial if you already have Python installed on your system. Example API interface for videohash : <https://gist.github.com/akamhy/7d7f50b1d2b9c66679e7fe16adb52c15>.
+
+* What does the library do with non-video files?
+  > See https://github.com/akamhy/videohash/discussions/81
