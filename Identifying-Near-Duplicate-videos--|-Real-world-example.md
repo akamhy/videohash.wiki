@@ -7,7 +7,7 @@ You are wasting time on Reddit and you came across the following meme, and now y
 <sub>Source: https://www.reddit.com/r/IndianDankMemes/comments/s0bikx/yes_guys/</sub>
 </div>
 
-You want to get to the original video, the one just below this line. But how do we do it?
+You want to get to the original video, the one just below this line. But how do you make it happen? Unlike images, we don't have any reverse video search services such as TinEye or Google's reverse image search.
 
 <div align="center">
 
@@ -15,3 +15,8 @@ You want to get to the original video, the one just below this line. But how do 
 
 <sub>Source: https://www.youtube.com/watch?v=sJxDS1QInD0</sub>
 </div>
+
+
+I have not created any reverse video search service but this package can be used to implement a scalable near-duplicate video retrieval (NDVR) system aka reverse video search service.
+
+Videohash works by extracting frames at a default rate of 1 fps from videos then shrinking the frames to a 144x144 pixel square image and finally making a collage of these shrinked frames. The wavelet hash value of the collage is videohash value for the video. 
