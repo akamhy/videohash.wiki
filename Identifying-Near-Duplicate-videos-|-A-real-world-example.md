@@ -89,3 +89,25 @@ Collage generated from the frames of the original video.
 
 The final step is to calculate the hash value of the collage, which is in fact an image. We've reduced the problem of video hashing to that of the already solved problem of images hashing. The package calculates the wavelet hash value for the collage. Read more about wavelet hashing at <https://fullstackml.com/wavelet-image-hash-in-python-3504fdd282b5>.
 
+### Code
+
+All the above stuff can be done using three lines of Python. Try:
+
+```python
+import videohash
+
+vh1 = videohash.VideoHash(url="https://user-images.githubusercontent.com/64683866/148959826-9b83c1ad-f9ef-4054-83df-d420ca318de6.mp4")
+
+vh2 = videohash.VideoHash(url="https://user-images.githubusercontent.com/64683866/148960165-a210f2d2-6c41-4349-bd8d-a4cb673bc0af.mp4")
+
+print(vh1 - vh2)
+
+print(vh1 == vh2)
+```
+<sub>Run @ https://replit.com/@akamhy/ronaldo-videohash#main.py</sub>
+
+Output
+```bash
+0
+True
+```
