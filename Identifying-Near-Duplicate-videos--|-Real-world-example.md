@@ -19,4 +19,8 @@ You want to get to the original video, the one just below this line. But how do 
 
 I have not created any reverse video search service but this package can be used to implement a scalable near-duplicate video retrieval (NDVR) system aka reverse video search service.
 
-Videohash works by extracting frames at a default rate of 1 fps from videos then shrinking the frames to a 144x144 pixel square image and finally making a collage of these shrinked frames. The wavelet hash value of the collage is videohash value for the video. 
+Videohash works by extracting frames at a default rate of 1 fps from videos then shrinking the frames to a 144x144 pixel square image and finally making a collage of these shrunk frames. The wavelet hash value of the collage is videohash value for the video. 
+
+
+
+File Host issue: https://github.com/akamhy/videohash/issues/82
