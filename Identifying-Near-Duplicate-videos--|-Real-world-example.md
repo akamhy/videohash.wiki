@@ -37,7 +37,7 @@ The original post by Ronaldo didn't have any text which was added by the person 
 
 ### Extraction of frames
 
-Frames are extracted by the [framesextractor.py](https://github.com/akamhy/videohash/blob/main/videohash/framesextractor.py) module, which calls the FFmpeg to detect the amount of cropping to remove the black bar aka letter boxing. And again calls the FFmpeg to remove the black bars, extract frames and reduce the frame size to 144x144, these 3 tasks are done simultaneously.
+Frames are extracted by the [framesextractor.py](https://github.com/akamhy/videohash/blob/main/videohash/framesextractor.py) module, which calls the FFmpeg to detect the amount of cropping to remove the black bar aka letterboxing. And again calls the FFmpeg to remove the black bars, extract frames and reduce the frame size to 144x144, these 3 tasks are done simultaneously.
 
 Frames of the meme video.
 <div align="center">
@@ -70,5 +70,14 @@ Frames of the original video.
 ![video_frame_0000010](https://user-images.githubusercontent.com/64683866/148976685-0b9bb2af-8f9b-41fd-92aa-ce9765e69366.jpeg)
 
 </div>
+
+### Making of collage
+
+<div align="center">
+
+![meme collage](https://user-images.githubusercontent.com/64683866/148977374-f411efd4-ad3c-4923-8f33-d407a4d08fd4.jpg)
+![original video collage](https://user-images.githubusercontent.com/64683866/148977448-ec54d332-dee4-487b-96a1-ca10844b6dbb.jpg)
+</div>
+
 
 File Host issue: https://github.com/akamhy/videohash/issues/82
