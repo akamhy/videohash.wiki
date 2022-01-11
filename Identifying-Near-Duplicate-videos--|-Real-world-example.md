@@ -75,9 +75,11 @@ Frames of the original video.
 
 <div align="center">
 
-![meme collage](https://user-images.githubusercontent.com/64683866/148977374-f411efd4-ad3c-4923-8f33-d407a4d08fd4.jpg)
-![original video collage](https://user-images.githubusercontent.com/64683866/148977448-ec54d332-dee4-487b-96a1-ca10844b6dbb.jpg)
+<img src="https://user-images.githubusercontent.com/64683866/148977374-f411efd4-ad3c-4923-8f33-d407a4d08fd4.jpg" alt="meme collage" width="600"/>
+
+<img src="https://user-images.githubusercontent.com/64683866/148977448-ec54d332-dee4-487b-96a1-ca10844b6dbb.jpg" alt="original video collage" width="600"/>
 </div>
+
 
 
 File Host issue: https://github.com/akamhy/videohash/issues/82
