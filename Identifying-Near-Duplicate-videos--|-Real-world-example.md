@@ -1,4 +1,4 @@
-We have the following video with text and we want to find the original video without the text.
+You are wasting time on Reddit and you came across the following meme, and now you would like to make your own meme using the original video but how do you find the original video? You can actually ask the OP but let's assume they wouldn't tell you.
 
 <div align="center">
 
@@ -7,7 +7,7 @@ We have the following video with text and we want to find the original video wit
 <sub>Source: https://www.reddit.com/r/IndianDankMemes/comments/s0bikx/yes_guys/</sub>
 </div>
 
-And want to get to the original video, the one just below this line. But how do we do it?
+You want to get to the original video, the one just below this line. But how do we do it?
 
 <div align="center">
 
