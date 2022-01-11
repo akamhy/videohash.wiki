@@ -73,12 +73,12 @@ Frames of the original video.
 
 ### Making of collage
 
-Collage of the meme video.
+Collage generated from the frames of the meme video.
 <div align="center">
 <img src="https://user-images.githubusercontent.com/64683866/148977374-f411efd4-ad3c-4923-8f33-d407a4d08fd4.jpg" alt="meme collage" width="600"/>
 </div>
 
-Collage of the original video.
+Collage generated from the frames of the original video.
 <div align="center">
 <img src="https://user-images.githubusercontent.com/64683866/148977448-ec54d332-dee4-487b-96a1-ca10844b6dbb.jpg" alt="original video collage" width="600"/>
 </div>
