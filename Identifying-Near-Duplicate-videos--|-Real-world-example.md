@@ -87,5 +87,3 @@ Collage of the original video.
 
 Read https://fullstackml.com/wavelet-image-hash-in-python-3504fdd282b5
 
-
-File Host issue: https://github.com/akamhy/videohash/issues/82
