@@ -83,6 +83,9 @@ Collage of the original video.
 <img src="https://user-images.githubusercontent.com/64683866/148977448-ec54d332-dee4-487b-96a1-ca10844b6dbb.jpg" alt="original video collage" width="600"/>
 </div>
 
+### Wavelet hash of collage
+
+Read https://fullstackml.com/wavelet-image-hash-in-python-3504fdd282b5
 
 
 File Host issue: https://github.com/akamhy/videohash/issues/82
