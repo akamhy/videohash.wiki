@@ -87,5 +87,5 @@ Collage generated from the frames of the original video.
 
 ### Wavelet hash of collage
 
-The final step is to calculate the hash value of the collage, which is in fact an image. We've reduced the problem of videohash to that of the already solved problem of images hashing. The package calculates the wavelet hash value for the collage. Read more about wavelet hashing at <https://fullstackml.com/wavelet-image-hash-in-python-3504fdd282b5>.
+The final step is to calculate the hash value of the collage, which is in fact an image. We've reduced the problem of video hashing to that of the already solved problem of images hashing. The package calculates the wavelet hash value for the collage. Read more about wavelet hashing at <https://fullstackml.com/wavelet-image-hash-in-python-3504fdd282b5>.
 
